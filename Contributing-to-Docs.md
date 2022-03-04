@@ -1,13 +1,11 @@
-# Contributing to the "Docs" website
-
-## Links
+## Using links
 
 Except for external links (links pointing to another website), all links should be relative (namely without `https://docs...`), and end with `.md`, not `.html`. For instance:
 ```
 [Install the app](/quickstart/install-the-app.md)
 ```
 
-## Images
+## Using images
 
 Images should be referenced by their absolute URL (namely without `https://docs...`), for instance:
 ```
@@ -16,7 +14,7 @@ Images should be referenced by their absolute URL (namely without `https://docs.
 
 N.B: Images are expensive to maintain, keep up to date, and hard check, use them only when necessary
 
-## Style guide
+## Writing guide
 
 Words are an important part of how software works. Just as we have a style guide for our code, we have a style guide for our tone and our voice. Even though there may be dozens of people creating a product, it should still sound like we speak in one consistent voice.
 
@@ -47,7 +45,7 @@ Words are an important part of how software works. Just as we have a style guide
 - **Pull request:** Never abbreviate `pull request`. `Pull request` is always lowercase unless it's starting a sentence.
 - **Repository:** Never abbreviate `repository`. `Repository` is always lowercase unless it's starting a sentence.
 
-### Capitalization guidelines
+## Capitalization guidelines
 
 Use sentence-case capitalization for everything in the UI. Sentence case is predominantly lowercase. Capitalize only the initial character of the first word, and other words that require capitalization, like:
 - **Proper nouns.** Objects in the product _are not_ considered proper nouns e.g. reports, requests, etc. Proprietary feature names eg. Permanent Owners, Connected Apps _are_ considered proper nouns.
@@ -63,7 +61,7 @@ Why sentence case?
 - It’s generally accepted as the quickest to read
 - It’s the easiest form to distinguish between common and proper nouns
 
-### How to refer to UI elements
+## How to refer to UI elements
 When writing about a UI element, use the same capitalization as used in the UI.
 
 For example, if an input field is labeled "Name" then you refer to this as the "Name input field". Similarly, if a button has the label "Save" in it, then it is correct to refer to the "Save button".
