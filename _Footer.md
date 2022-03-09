@@ -1,1 +1,1 @@
-(c) Copyright 2021-2022 SalesTim SAS, all rights reserved.
+_[nBold Docs contributing guide](https://github.com/nboldhq/docs/wiki)_
